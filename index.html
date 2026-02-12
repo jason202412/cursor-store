@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>Cursor Store 示例页面</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui,
+          sans-serif;
+        background: #0f172a;
+        color: #e5e7eb;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      }
+      .card {
+        background: radial-gradient(circle at top left, #1d4ed8, #020617);
+        border-radius: 16px;
+        padding: 32px 40px;
+        box-shadow: 0 24px 80px rgba(15, 23, 42, 0.8);
+        max-width: 480px;
+        text-align: center;
+      }
+      h1 {
+        font-size: 28px;
+        margin: 0 0 8px;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      .tag {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        background: rgba(15, 23, 42, 0.8);
+        border: 1px solid rgba(148, 163, 184, 0.4);
+        color: #e5e7eb;
+        margin-bottom: 16px;
+      }
+      .button {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 8px;
+        padding: 10px 18px;
+        background: #2563eb;
+        color: white;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 500;
+        box-shadow: 0 10px 30px rgba(37, 99, 235, 0.5);
+        transition: transform 0.15s ease, box-shadow 0.15s ease,
+          background 0.15s ease;
+      }
+      .button:hover {
+        transform: translateY(-1px);
+        background: #1d4ed8;
+        box-shadow: 0 14px 40px rgba(37, 99, 235, 0.7);
+      }
+      .button:active {
+        transform: translateY(0);
+        box-shadow: 0 6px 20px rgba(37, 99, 235, 0.6);
+      }
+      .button-icon {
+        font-size: 16px;
+      }
+      .footer {
+        margin-top: 12px;
+        font-size: 12px;
+        color: #9ca3af;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="tag">Cursor Store · Demo</div>
+      <h1>你好，Cursor！</h1>
+      <p>这是一个由 AI 自动创建并提交到 GitHub 的简单 HTML 页面。</p>
+      <button class="button" onclick="alert('提交成功！欢迎使用 Cursor 🎉')">
+        <span class="button-icon">⚡</span>
+        <span>点我测试一下</span>
+      </button>
+      <div class="footer">
+        仓库：<code>cursor-store</code> · Powered by Git &amp; Cursor
+      </div>
+    </main>
+  </body>
+</html>
